@@ -1,0 +1,862 @@
+2026-12-03 01:05:53,626 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:05:53,627 | INFO     | saucedemo | 🚀 测试会话开始
+2026-12-03 01:05:53,696 | INFO     | saucedemo | 🌐 网络诊断 https://www.saucedemo.com/: DNS=1.3ms, TCP连接=21.3ms, TTFB=47.1ms, 状态=OK
+2026-12-03 01:05:53,786 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:05:53,786 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:05:53,786 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:05:53,786 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:05:53,787 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:05:54,966 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:05:55,280 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:05:55,280 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:05:55,370 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:05:55,426 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:05:55,499 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:05:55,793 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:05:55,843 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:06:26,022 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:06:58,194 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:07:30,368 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'cart' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:07:30,441 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_cart.png
+2026-12-03 01:07:30,485 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:07:30,568 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:07:30,621 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:07:33,623 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:07:33,623 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:07:33,623 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:07:33,623 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:07:33,624 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:07:34,437 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:07:34,716 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:07:34,720 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:07:34,836 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:07:34,882 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:07:34,939 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:07:35,178 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:07:35,218 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:07:35,774 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue-shopping')
+2026-12-03 01:08:05,931 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'inventory' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:08:38,093 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'inventory' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:09:10,268 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'inventory' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/cart.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:09:10,312 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_inventory.png
+2026-12-03 01:09:10,319 | WARNING  | saucedemo | 🐢 慢用例 [1m34s > 阈值 1m00s]: testcases/test_cart.py::TestCart::test_cart_continue_shopping_back_to_products
+2026-12-03 01:09:10,379 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/test_cart_continue_shopping_back_to_products_call_FAIL.png
+2026-12-03 01:09:10,387 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:09:10,484 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:09:10,561 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:09:13,564 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:09:13,564 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:09:13,564 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:09:13,564 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:09:13,565 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:09:14,381 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:09:14,710 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:09:14,711 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:09:14,792 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:09:14,847 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:09:14,909 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:09:35,409 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 1/3 次（20s），2.0s 后重试…
+2026-12-03 01:09:57,665 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 2/3 次（20s），2.0s 后重试…
+2026-12-03 01:10:19,920 | ERROR    | saucedemo | ❌ 等待超时 购物车角标数量 = 6 (单次 20s × 3 次共 60s，实际耗时 64.8s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:10:19,920 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:10:19,954 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:10:50,126 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:11:22,293 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:11:54,461 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'cart' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:11:54,530 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_cart.png
+2026-12-03 01:11:54,545 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:11:54,609 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:11:54,677 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:11:57,679 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:11:57,679 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:11:57,679 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:11:57,679 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:11:57,679 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:11:58,514 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:11:58,881 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:11:58,881 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:11:58,948 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:11:58,990 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:11:59,043 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:12:19,853 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 1/3 次（20s），2.0s 后重试…
+2026-12-03 01:12:41,991 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 2/3 次（20s），2.0s 后重试…
+2026-12-03 01:13:04,134 | ERROR    | saucedemo | ❌ 等待超时 购物车角标数量 = 6 (单次 20s × 3 次共 60s，实际耗时 64.4s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:13:04,134 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:13:04,169 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:13:34,327 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:14:06,485 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:14:38,653 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'cart' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:14:38,725 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_cart.png
+2026-12-03 01:14:38,743 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:14:38,808 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:14:38,898 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:14:38,900 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:14:38,901 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:14:38,901 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:14:38,901 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:14:38,901 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:14:39,797 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:14:40,017 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:14:40,018 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:14:40,576 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:14:40,611 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:14:40,663 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:14:40,903 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:14:40,944 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:14:41,007 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:15:11,170 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'checkout-step-one' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:15:43,333 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'checkout-step-one' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:16:15,497 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'checkout-step-one' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/cart.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:16:15,545 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_checkout-step-one.png
+2026-12-03 01:16:15,551 | WARNING  | saucedemo | 🐢 慢用例 [1m34s > 阈值 1m00s]: testcases/test_cart.py::TestCart::test_cart_checkout_to_step_one
+2026-12-03 01:16:15,611 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/test_cart_checkout_to_step_one_call_FAIL.png
+2026-12-03 01:16:15,618 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:16:15,677 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:16:15,728 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:16:18,730 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:16:18,731 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:16:18,731 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:16:18,731 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:16:18,731 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:16:19,536 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:16:19,789 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:16:19,789 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:16:19,910 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:16:19,966 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:16:20,023 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:16:40,854 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 1/3 次（20s），2.0s 后重试…
+2026-12-03 01:17:02,991 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 2/3 次（20s），2.0s 后重试…
+2026-12-03 01:17:25,146 | ERROR    | saucedemo | ❌ 等待超时 购物车角标数量 = 6 (单次 20s × 3 次共 60s，实际耗时 64.4s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:17:25,147 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:17:25,184 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:17:55,354 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:18:27,516 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:18:59,683 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'cart' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:18:59,752 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_cart.png
+2026-12-03 01:18:59,769 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:18:59,834 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:18:59,898 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:19:02,900 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:19:02,900 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:19:02,900 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:19:02,900 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:19:02,901 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:19:03,773 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:19:04,051 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:19:04,052 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:19:04,147 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:19:04,191 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:19:04,266 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:19:04,519 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:19:04,560 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:19:05,116 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:19:05,132 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:19:05,195 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:19:05,208 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:19:05,210 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:19:05,211 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:19:05,211 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:19:05,211 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:19:05,211 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:19:06,038 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:19:06,357 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:19:06,358 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:19:06,480 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:19:06,528 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:19:06,597 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:19:06,862 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:19:06,901 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:19:08,896 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:19:08,959 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:19:08,972 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:19:08,975 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:19:08,975 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:19:08,975 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:19:08,975 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:19:08,976 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:19:09,815 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:19:10,091 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:19:10,092 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:19:10,205 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:19:10,264 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:19:10,333 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:19:30,855 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 1/3 次（20s），2.0s 后重试…
+2026-12-03 01:19:53,111 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 2/3 次（20s），2.0s 后重试…
+2026-12-03 01:20:15,393 | ERROR    | saucedemo | ❌ 等待超时 购物车角标数量 = 6 (单次 20s × 3 次共 60s，实际耗时 64.8s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:20:15,394 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:20:15,429 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:20:45,592 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:21:17,740 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:21:49,906 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'cart' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:21:49,971 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_cart.png
+2026-12-03 01:21:49,987 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:21:50,049 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:21:50,122 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:21:53,124 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:21:53,124 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:21:53,124 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:21:53,124 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:21:53,125 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:21:53,965 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:21:54,167 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:21:54,167 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:21:54,736 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:21:54,772 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:21:54,827 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:21:55,061 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:21:55,102 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:21:55,669 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:21:55,732 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:21:55,745 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:21:55,747 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:21:55,747 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:21:55,747 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:21:55,747 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:21:55,748 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:21:56,559 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:21:56,829 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:21:56,833 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:21:56,939 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:21:56,987 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:21:57,043 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:22:17,533 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 1/3 次（20s），2.0s 后重试…
+2026-12-03 01:22:39,770 | WARNING  | saucedemo | ⚠️ 等待超时 购物车角标数量 = 6 第 2/3 次（20s），2.0s 后重试…
+2026-12-03 01:23:02,016 | ERROR    | saucedemo | ❌ 等待超时 购物车角标数量 = 6 (单次 20s × 3 次共 60s，实际耗时 64.7s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:23:02,016 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:23:02,049 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:23:32,212 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 1/3 次（30s），2.0s 后重试…
+2026-12-03 01:24:04,374 | WARNING  | saucedemo | ⚠️ 等待超时 URL 包含 'cart' 第 2/3 次（30s），2.0s 后重试…
+2026-12-03 01:24:36,538 | ERROR    | saucedemo | ❌ 等待超时 URL 包含 'cart' (单次 30s × 3 次共 90s，实际耗时 94.5s)；URL=https://www.saucedemo.com/inventory.html, readyState=complete, windows=1, iframes=0
+2026-12-03 01:24:36,616 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/url_timeout_cart.png
+2026-12-03 01:24:36,632 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:36,696 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:36,762 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:39,764 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:39,764 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:39,764 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:39,765 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:39,765 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:40,620 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:40,940 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:40,940 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:41,027 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:41,065 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:41,119 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:41,350 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:24:41,389 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:41,459 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:41,538 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:41,551 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:41,553 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:41,553 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:41,553 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:41,554 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:41,554 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:42,393 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:42,644 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:42,647 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:42,758 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:42,799 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:42,866 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:43,116 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:24:43,162 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:43,229 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:43,309 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:43,322 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:43,325 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:43,325 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:43,325 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:43,325 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:43,325 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:44,247 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:44,383 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:44,384 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:44,948 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:44,983 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:45,031 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:45,744 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:24:45,784 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:45,845 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:45,925 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:45,937 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:45,939 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:45,939 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:45,939 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:45,939 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:45,939 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:46,788 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:47,129 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:47,130 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:47,204 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:47,250 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:47,314 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:47,554 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:24:47,596 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:48,158 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:48,216 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:48,229 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:48,231 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:48,231 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:48,231 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:48,231 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:48,232 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:49,061 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:49,347 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:49,347 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:49,446 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:49,488 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:49,555 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:49,804 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 6 件，进入购物车
+2026-12-03 01:24:49,848 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:50,412 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:50,493 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:50,506 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:50,509 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:50,509 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:50,509 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:50,509 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:50,509 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:51,333 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:51,656 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:51,658 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:51,753 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:51,799 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:51,866 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:52,020 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:24:52,071 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:52,090 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:24:52,137 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:24:52,194 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'cancel')
+2026-12-03 01:24:52,205 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:52,285 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:52,298 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:52,301 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:52,301 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:52,301 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:52,301 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:52,301 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:53,141 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:53,493 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:53,493 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:53,572 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:53,613 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:53,680 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:53,835 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:24:53,885 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:53,903 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:24:53,948 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:24:53,996 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:24:54,030 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:24:54,066 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:24:54,117 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:24:54,641 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:54,705 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:54,717 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:54,720 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:54,720 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:54,720 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:54,720 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:54,721 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:55,536 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:55,828 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:55,828 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:55,948 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:55,992 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:56,054 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:56,238 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:24:56,296 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:56,310 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:24:56,352 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:24:56,392 | INFO     | saucedemo | ⌨️ 输入文本 '' 到 ('id', 'last-name')
+2026-12-03 01:24:56,417 | INFO     | saucedemo | ⌨️ 输入文本 '' 到 ('id', 'postal-code')
+2026-12-03 01:24:56,461 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:24:56,469 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:56,533 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:56,545 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:56,548 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:56,548 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:56,548 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:56,548 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:56,548 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:57,351 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:24:57,649 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:24:57,650 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:24:57,856 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:24:57,913 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:24:58,040 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:24:58,192 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:24:58,232 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:24:58,752 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:24:58,790 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:24:58,832 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:24:58,869 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:24:58,921 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:24:58,931 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:24:58,996 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:24:59,009 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:59,012 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:24:59,012 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:24:59,012 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:24:59,012 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:24:59,012 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:24:59,813 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:00,063 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:00,063 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:00,190 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:00,249 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:00,316 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:00,478 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:00,524 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:00,546 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:00,595 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:00,641 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:00,675 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:00,733 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:00,745 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:00,825 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:00,837 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:00,840 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:00,840 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:00,840 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:00,840 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:00,840 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:01,753 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:02,022 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:02,023 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:02,102 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:02,148 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:02,213 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:02,363 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:02,409 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:02,423 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:02,465 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:03,087 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:03,097 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:03,162 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:03,174 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:03,177 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:03,177 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:03,177 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:03,178 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:03,178 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:03,997 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:04,332 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:04,333 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:04,447 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:04,483 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:04,533 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:05,173 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:05,213 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:05,729 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:05,769 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:05,780 | INFO     | saucedemo | 📋 quick_setup_step_two: 填写结账信息，进入 step two
+2026-12-03 01:25:05,813 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:05,846 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:05,881 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:05,929 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:05,981 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'cancel')
+2026-12-03 01:25:06,495 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:06,575 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:06,588 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:06,590 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:06,590 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:06,590 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:06,590 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:06,590 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:07,421 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:07,705 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:07,705 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:07,819 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:07,858 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:07,915 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:08,566 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:08,605 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:08,619 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:08,664 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:08,675 | INFO     | saucedemo | 📋 quick_setup_step_two: 填写结账信息，进入 step two
+2026-12-03 01:25:08,709 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:08,742 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:08,778 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:08,827 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:08,890 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:08,971 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:08,984 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:08,986 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:08,986 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:08,986 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:08,986 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:08,987 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:09,810 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:10,143 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:10,143 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:10,237 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:10,284 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:10,350 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:10,502 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:10,549 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:10,617 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:11,164 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:11,198 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:11,233 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:11,280 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:11,306 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:11,387 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:11,414 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:11,417 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:11,417 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:11,417 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:11,417 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:11,417 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:12,250 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:12,505 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:12,505 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:12,632 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:12,678 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:12,728 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:13,337 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:13,381 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:13,443 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:13,487 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:13,520 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:13,554 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:13,603 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:13,626 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:13,706 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:13,720 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:13,722 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:13,723 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:13,723 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:13,723 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:13,723 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:14,634 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:14,777 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:14,777 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:15,342 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:15,378 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:15,437 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:15,584 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:15,627 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:15,646 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:15,688 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:15,704 | INFO     | saucedemo | 📋 quick_setup_step_two: 填写结账信息，进入 step two
+2026-12-03 01:25:15,742 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:15,775 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:15,810 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:15,861 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:15,895 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:15,959 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:15,972 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:15,975 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:15,975 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:15,975 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:15,975 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:15,975 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:16,929 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:17,047 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:17,048 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:17,616 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:17,652 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:17,705 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:17,854 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:17,896 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:18,412 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:18,450 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:18,462 | INFO     | saucedemo | 📋 quick_setup_step_two: 填写结账信息，进入 step two
+2026-12-03 01:25:18,495 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:18,529 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:18,566 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:18,614 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:19,178 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'finish')
+2026-12-03 01:25:19,193 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:19,274 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:19,287 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:19,290 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:19,290 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:19,290 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:19,290 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:19,290 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:20,116 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:20,388 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:20,388 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:20,510 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:20,556 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:20,625 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:20,780 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:20,840 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:20,859 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:20,901 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:20,915 | INFO     | saucedemo | 📋 quick_setup_step_two: 填写结账信息，进入 step two
+2026-12-03 01:25:20,950 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:20,984 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:21,019 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:21,066 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:21,587 | INFO     | saucedemo | ✅ quick_setup_complete: 点击 Finish 完成订单
+2026-12-03 01:25:21,628 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'finish')
+2026-12-03 01:25:22,184 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'back-to-products')
+2026-12-03 01:25:22,199 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:22,281 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:22,294 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:22,297 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:22,297 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:22,297 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:22,297 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:22,297 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:23,140 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:23,410 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:23,411 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:23,542 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:23,584 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:23,649 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:23,811 | INFO     | saucedemo | 🛒 quick_setup_cart: 加购 3 件，进入购物车
+2026-12-03 01:25:23,862 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:23,877 | INFO     | saucedemo | 💳 quick_setup_checkout: 进入结账 step one
+2026-12-03 01:25:23,917 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'checkout')
+2026-12-03 01:25:24,435 | INFO     | saucedemo | 📋 quick_setup_step_two: 填写结账信息，进入 step two
+2026-12-03 01:25:24,465 | INFO     | saucedemo | ⌨️ 输入文本 'Test' 到 ('id', 'first-name')
+2026-12-03 01:25:24,497 | INFO     | saucedemo | ⌨️ 输入文本 'User' 到 ('id', 'last-name')
+2026-12-03 01:25:24,529 | INFO     | saucedemo | ⌨️ 输入文本 '12345' 到 ('id', 'postal-code')
+2026-12-03 01:25:24,576 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'continue')
+2026-12-03 01:25:24,587 | INFO     | saucedemo | ✅ quick_setup_complete: 点击 Finish 完成订单
+2026-12-03 01:25:24,628 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'finish')
+2026-12-03 01:25:25,147 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:25,210 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:25,224 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:25,234 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:25,234 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:25,234 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:25,234 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:25,234 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:26,055 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:26,058 | INFO     | saucedemo | 🏷️ 关键字用例: 冒烟_登录成功，共 7 步
+2026-12-03 01:25:26,059 | INFO     | saucedemo | ▶ 关键字: open | {'keyword': 'open', 'url': 'https://www.saucedemo.com/'}
+2026-12-03 01:25:26,212 | INFO     | saucedemo | ▶ 关键字: input | {'keyword': 'input', 'page': 'login', 'locator': 'USERNAME_INPUT', 'text': 'standard_user'}
+2026-12-03 01:25:26,815 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:26,815 | INFO     | saucedemo | ▶ 关键字: input | {'keyword': 'input', 'page': 'login', 'locator': 'PASSWORD_INPUT', 'text': 'secret_sauce'}
+2026-12-03 01:25:26,850 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:26,851 | INFO     | saucedemo | ▶ 关键字: click | {'keyword': 'click', 'page': 'login', 'locator': 'LOGIN_BUTTON'}
+2026-12-03 01:25:26,903 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:26,904 | INFO     | saucedemo | ▶ 关键字: assert_url_contains | {'keyword': 'assert_url_contains', 'text': 'inventory'}
+2026-12-03 01:25:26,937 | INFO     | saucedemo | ▶ 关键字: assert_title | {'keyword': 'assert_title', 'text': 'Swag Labs'}
+2026-12-03 01:25:26,948 | INFO     | saucedemo | ▶ 关键字: assert_text_visible | {'keyword': 'assert_text_visible', 'page': 'products', 'locator': 'TITLE_LABEL'}
+2026-12-03 01:25:26,952 | INFO     | saucedemo | ✅ 关键字用例通过: 冒烟_登录成功
+2026-12-03 01:25:26,953 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:27,033 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:27,046 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:27,048 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:27,048 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:27,048 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:27,048 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:27,048 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:27,881 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:27,887 | INFO     | saucedemo | 🏷️ 关键字用例: 冒烟_登录加购进购物车，共 10 步
+2026-12-03 01:25:27,888 | INFO     | saucedemo | ▶ 关键字: open | {'keyword': 'open', 'url': 'https://www.saucedemo.com/'}
+2026-12-03 01:25:28,224 | INFO     | saucedemo | ▶ 关键字: input | {'keyword': 'input', 'page': 'login', 'locator': 'USERNAME_INPUT', 'text': 'standard_user'}
+2026-12-03 01:25:28,317 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:28,317 | INFO     | saucedemo | ▶ 关键字: input | {'keyword': 'input', 'page': 'login', 'locator': 'PASSWORD_INPUT', 'text': 'secret_sauce'}
+2026-12-03 01:25:28,361 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:28,361 | INFO     | saucedemo | ▶ 关键字: click | {'keyword': 'click', 'page': 'login', 'locator': 'LOGIN_BUTTON'}
+2026-12-03 01:25:28,429 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:28,429 | INFO     | saucedemo | ▶ 关键字: assert_url_contains | {'keyword': 'assert_url_contains', 'text': 'inventory'}
+2026-12-03 01:25:28,464 | INFO     | saucedemo | ▶ 关键字: click | {'keyword': 'click', 'page': 'products', 'locator': 'ADD_TO_CART_BTN'}
+2026-12-03 01:25:28,514 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "button[data-test^='add-to-cart']")
+2026-12-03 01:25:28,514 | INFO     | saucedemo | ▶ 关键字: assert_text_visible | {'keyword': 'assert_text_visible', 'page': 'products', 'locator': 'SHOPPING_CART_BADGE'}
+2026-12-03 01:25:28,519 | INFO     | saucedemo | ▶ 关键字: click | {'keyword': 'click', 'page': 'products', 'locator': 'SHOPPING_CART_LINK'}
+2026-12-03 01:25:28,570 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', "[data-test='shopping-cart-link']")
+2026-12-03 01:25:28,570 | INFO     | saucedemo | ▶ 关键字: wait_url_contains | {'keyword': 'wait_url_contains', 'text': 'cart'}
+2026-12-03 01:25:28,579 | INFO     | saucedemo | ▶ 关键字: assert_text_visible | {'keyword': 'assert_text_visible', 'page': 'cart', 'locator': 'CHECKOUT_BTN'}
+2026-12-03 01:25:28,584 | INFO     | saucedemo | ✅ 关键字用例通过: 冒烟_登录加购进购物车
+2026-12-03 01:25:28,585 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:28,651 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:28,664 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:28,667 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:28,667 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:28,667 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:28,667 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:28,667 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:29,478 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:29,725 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:29,846 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:29,904 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:29,960 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:30,003 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:30,083 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:30,096 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:30,098 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:30,098 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:30,098 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:30,098 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:30,098 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:30,936 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:31,202 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:31,321 | INFO     | saucedemo | ⌨️ 输入文本 'problem_user' 到 ('id', 'user-name')
+2026-12-03 01:25:31,370 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:31,434 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:31,484 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:31,547 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:31,560 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:31,562 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:31,562 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:31,562 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:31,562 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:31,563 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:32,450 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:32,603 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:33,170 | INFO     | saucedemo | ⌨️ 输入文本 'performance_glitch_user' 到 ('id', 'user-name')
+2026-12-03 01:25:33,206 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:38,262 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:38,313 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:38,368 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:38,383 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:38,386 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:38,386 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:38,386 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:38,386 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:38,386 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:39,193 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:39,458 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:39,567 | INFO     | saucedemo | ⌨️ 输入文本 'error_user' 到 ('id', 'user-name')
+2026-12-03 01:25:39,629 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:39,697 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:39,758 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:39,822 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:39,835 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:39,837 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:39,837 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:39,837 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:39,837 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:39,838 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:40,660 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:40,964 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:41,106 | INFO     | saucedemo | ⌨️ 输入文本 'visual_user' 到 ('id', 'user-name')
+2026-12-03 01:25:41,145 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:41,206 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:41,256 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:41,319 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:41,332 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:41,334 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:41,335 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:41,335 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:41,335 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:41,335 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:42,154 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:42,446 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:42,561 | INFO     | saucedemo | ⌨️ 输入文本 'locked_out_user' 到 ('id', 'user-name')
+2026-12-03 01:25:42,608 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:42,674 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:42,693 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:42,772 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:42,785 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:42,788 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:42,788 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:42,788 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:42,788 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:42,788 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:43,632 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:43,834 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:44,391 | INFO     | saucedemo | ⌨️ 输入文本 '' 到 ('id', 'user-name')
+2026-12-03 01:25:44,430 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:44,483 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:44,503 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:44,565 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:44,578 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:44,581 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:44,581 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:44,581 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:44,581 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:44,581 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:45,407 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:45,748 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:45,862 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:45,897 | INFO     | saucedemo | ⌨️ 输入文本 '' 到 ('id', 'password')
+2026-12-03 01:25:45,953 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:45,977 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:46,040 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:46,053 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:46,055 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:46,055 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:46,055 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:46,055 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:46,056 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:46,879 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:47,164 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:47,266 | INFO     | saucedemo | ⌨️ 输入文本 'test_user' 到 ('id', 'user-name')
+2026-12-03 01:25:47,307 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:47,362 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:47,382 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:47,445 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:47,457 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:47,460 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:47,460 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:47,460 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:47,460 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:47,461 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:48,268 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:48,525 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:48,645 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:48,700 | INFO     | saucedemo | ⌨️ 输入文本 'secret_saucee' 到 ('id', 'password')
+2026-12-03 01:25:48,762 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:48,780 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:48,844 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:48,856 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:48,858 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:48,859 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:48,859 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:48,859 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:48,859 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:49,680 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:49,947 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:50,097 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:50,112 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:50,177 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:50,196 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:50,199 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:50,199 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:50,199 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:50,199 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:50,200 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:51,003 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:51,281 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:51,401 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:51,475 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:51,509 | INFO     | saucedemo | ⌨️ 输入文本 '' 到 ('id', 'password')
+2026-12-03 01:25:51,567 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:51,623 | INFO     | saucedemo | 🖱️ 已点击 ('css selector', '.error-button')
+2026-12-03 01:25:51,635 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:51,699 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:51,712 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:51,715 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:51,715 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:51,715 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:51,715 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:51,715 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:52,535 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:52,795 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:52,978 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:53,044 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:53,056 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:53,058 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:53,059 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:53,059 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:53,059 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:53,059 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:53,886 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:54,230 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:54,231 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:54,337 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:54,381 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:54,447 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:54,610 | INFO     | saucedemo | ◀ 清理 WebDriver
+2026-12-03 01:25:54,675 | INFO     | saucedemo | 🛑 浏览器已安全退出
+2026-12-03 01:25:54,688 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:54,690 | INFO     | saucedemo | ================================================================================
+2026-12-03 01:25:54,690 | INFO     | saucedemo | ▶ 初始化 WebDriver
+2026-12-03 01:25:54,690 | INFO     | saucedemo | 📌 初始化浏览器: chrome, headless=True
+2026-12-03 01:25:54,690 | INFO     | saucedemo | 🐳 检测到容器环境，启用 --disable-dev-shm-usage
+2026-12-03 01:25:54,691 | INFO     | saucedemo | 📌 使用 PATH 中的 chromedriver（容器镜像已内置）
+2026-12-03 01:25:55,582 | INFO     | saucedemo | ✅ 浏览器启动成功, 版本: 151.0.7922.169, 平台: linux, page_load_timeout: 90s, script_timeout: 60s
+2026-12-03 01:25:55,910 | INFO     | saucedemo | 🌐 已访问 https://www.saucedemo.com/
+2026-12-03 01:25:55,911 | INFO     | saucedemo | 🔑 quick_login: user=standard_user
+2026-12-03 01:25:55,998 | INFO     | saucedemo | ⌨️ 输入文本 'standard_user' 到 ('id', 'user-name')
+2026-12-03 01:25:56,044 | INFO     | saucedemo | ⌨️ 输入文本 'secret_sauce' 到 ('id', 'password')
+2026-12-03 01:25:56,106 | INFO     | saucedemo | 🖱️ 已点击 ('id', 'login-button')
+2026-12-03 01:25:56,321 | INFO     | saucedemo | 📸 截图保存: /__w/SauceDemo-TestAuto/SauceDemo-TestAuto/screenshots/test_detail_add_to_cart[1]_call_FAIL.png
